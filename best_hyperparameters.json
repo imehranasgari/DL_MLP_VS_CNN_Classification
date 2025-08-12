@@ -1,0 +1,1 @@
+{"wide_units": 64, "deep_units_1": 128, "deep_units_2": 128, "dropout_1": 0.2, "deep_units_3": 128, "combined_units": 64, "dropout_2": 0.2, "learning_rate": 0.0011262638170707615}
